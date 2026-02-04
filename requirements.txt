@@ -1,0 +1,6 @@
+py-clob-client
+requests
+PyYAML
+streamlit
+pandas
+python-dotenv
